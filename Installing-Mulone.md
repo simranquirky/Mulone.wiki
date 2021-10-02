@@ -30,6 +30,28 @@ You can install the same using the yum command.
 ```bash
 $ yum install httpd -y
 ```
-### STEP 4: Comfiguring users file
+### STEP 4: Install python 
+```bash
+$ yum install python -y
+```
+
 ### STEP 5: Moving files to /var/www/html
+```bash
+$  mv <list_of_all_frontend_files_here> /var/www/html
+```
 ### STEP 6: Moving files to /var/www/cgi-bin
+```bash
+$ mv /Backend/* /var/www/cgi-bin
+
+```
+
+### STEP 7: Update the URLs in the frontend files
+the URLs of the respective backend files need to be updated in the frontend file
+
+### STEP 9: Start the server
+```bash
+$ systemctl start httpd
+$ systemctl status httpd
+
+```
+The status command confirms the successful start of our server
